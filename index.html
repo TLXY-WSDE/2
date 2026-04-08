@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智能送货系统</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "微软雅黑", sans-serif;
+        }
+        body {
+            background-color: #f5f7fa;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .header {
+            width: 100%;
+            padding: 30px 0;
+            text-align: center;
+            color: #2c3e50;
+            font-size: 32px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+        .login-box {
+            width: 420px;
+            height: 420px;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .login-btn {
+            width: 280px;
+            height: 60px;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: 0.3s;
+            color: white;
+        }
+        .user { background-color: #3498db; }
+        .delivery { background-color: #2ecc71; }
+        .admin { background-color: #e74c3c; }
+        .login-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+    </style>
+</head>
+<body>
+    <div class="header">智能送货系统</div>
+
+    <div class="login-box">
+        <!-- 下面这三行就是点击跳转代码 -->
+        <button class="login-btn user" onclick="location.href='user_login.html'">用户登录</button>
+        <button class="login-btn delivery" onclick="location.href='delivery_login.html'">送货员登录</button>
+        <button class="login-btn admin" onclick="location.href='admin_login.html'">管理人员登录</button>
+    </div>
+</body>
+</html>
